@@ -84,16 +84,6 @@ Currently studying for certifications like the **CKA (Kubernetes)** and **AWS Fo
 
 ---
 
-## Pinned Labs
-
-| Repo | What it is |
-|------|-----------|
-| [`cka-lab`](https://github.com/alan-veras/cka-lab) | kubeadm cluster study lab: RBAC, NetworkPolicies, PodSecurity, etcd backup/restore (CKA prep) |
-| [`terraform-aws-lab`](https://github.com/alan-veras/terraform-aws-lab) | AWS infra as code: VPC, security groups, EC2 with least-privilege principles |
-| [`security-writeups`](https://github.com/alan-veras/security-writeups) | Public CTF write-ups and security labs (Projeto Ares / UFC) |
-
----
-
 ## GitHub Stats
 
 <div align="center">
