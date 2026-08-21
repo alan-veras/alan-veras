@@ -1,7 +1,7 @@
 <!-- =========================================================
      ALAN VERAS • GITHUB PROFILE README
      Gray/Blue Theme • HTML Safe Version (EN)
-     Positioning: Infrastructure & Security — DevSecOps
+     Positioning: Infrastructure & Security, DevSecOps
 ========================================================= -->
 
 <!-- TYPING PHRASE (ANIMATED SVG) -->
@@ -16,13 +16,13 @@
 
 ## About Me
 
-I'm an **Infrastructure & Security Engineer focused on DevSecOps** — I build and operate the infrastructure that keeps critical systems in production: **secure by default, observable, and hard to break**.
+I'm an **Infrastructure & Security Engineer focused on DevSecOps**: I build and operate the infrastructure that keeps critical systems in production: **secure by default, observable, and hard to break**.
 
-At **Youlex** (legaltech), I worked on the **AWS production infrastructure** (EC2/ECR, GitHub Actions CI/CD, Docker, Cloudflare edge) and designed a **secure staging environment** — idempotent PII anonymization with an automated safety gate that **drops the schema if any real data remains**: zero exposure risk, by construction. As an independent consultant, I deployed and operated **containerized services on VPS** (Docker, Postgres, Redis) at **24/7 uptime** with SLA instrumentation — hands-on Linux administration and real incident response. I also lead **Ares**, a UFC extension project in **Cybersecurity/DevSecOps** (~14-member team, in-person CTF, security labs).
+At **Youlex** (legaltech), I worked on the **AWS production infrastructure** (EC2/ECR, GitHub Actions CI/CD, Docker, Cloudflare edge) and designed a **secure staging environment**: idempotent PII anonymization with an automated safety gate that **drops the schema if any real data remains**: zero exposure risk, by construction. As an independent consultant, I deployed and operated **containerized services on VPS** (Docker, Postgres, Redis) at **24/7 uptime** with SLA instrumentation, with hands-on Linux administration and real incident response. I also lead **Ares**, a UFC extension project in **Cybersecurity/DevSecOps** (~14-member team, in-person CTF, security labs).
 
-Currently studying for **CKA (Kubernetes)** and **AWS Certified Cloud Practitioner** — with public hands-on labs in my repos: a **kubeadm cluster** (RBAC, NetworkPolicies, PodSecurity) and **Terraform on AWS**.
+Currently studying for **CKA (Kubernetes)** and **AWS Certified Cloud Practitioner**, with public public hands-on labs in my repos: a **kubeadm cluster** (RBAC, NetworkPolicies, PodSecurity) and **Terraform on AWS**.
 
-> Background in **AI/MLOps & LLM Security** (RAG systems, quality gates, guardrails) — I know the workloads that run on top of the infrastructure I secure.
+> Background in **AI/MLOps & LLM Security** (RAG systems, quality gates, guardrails): I know the workloads that run on top of the infrastructure I secure.
 
 ---
 
@@ -73,7 +73,7 @@ Currently studying for **CKA (Kubernetes)** and **AWS Certified Cloud Practition
   <img src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white" />
 </div>
 
-### Differentiator — AI / MLOps & LLM Security
+### Differentiator AI / MLOps & LLM Security
 <div>
   <img src="https://img.shields.io/badge/RAG-0D1117?style=for-the-badge" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
@@ -88,8 +88,8 @@ Currently studying for **CKA (Kubernetes)** and **AWS Certified Cloud Practition
 
 | Repo | What it is |
 |------|-----------|
-| [`cka-lab`](https://github.com/alan-veras/cka-lab) | kubeadm cluster study lab — RBAC, NetworkPolicies, PodSecurity, etcd backup/restore (CKA prep) |
-| [`terraform-aws-lab`](https://github.com/alan-veras/terraform-aws-lab) | AWS infra as code — VPC, security groups, EC2 with least-privilege principles |
+| [`cka-lab`](https://github.com/alan-veras/cka-lab) | kubeadm cluster study lab: RBAC, NetworkPolicies, PodSecurity, etcd backup/restore (CKA prep) |
+| [`terraform-aws-lab`](https://github.com/alan-veras/terraform-aws-lab) | AWS infra as code: VPC, security groups, EC2 with least-privilege principles |
 | [`security-writeups`](https://github.com/alan-veras/security-writeups) | Public CTF write-ups and security labs (Projeto Ares / UFC) |
 
 ---
