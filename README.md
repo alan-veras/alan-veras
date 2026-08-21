@@ -16,11 +16,11 @@
 
 ## About Me
 
-I'm an **Infrastructure & Security Engineer focused on DevSecOps**: I build and operate the infrastructure that keeps critical systems in production: **secure by default, observable, and hard to break**.
+I'm an **Infrastructure & Security Engineer focused on DevSecOps**. I build and operate the infrastructure that keeps critical systems in production: **secure by default, observable, and hard to break**.
 
-At **Youlex** (legaltech), I worked on the **AWS production infrastructure** (EC2/ECR, GitHub Actions CI/CD, Docker, Cloudflare edge) and designed a **secure staging environment**: idempotent PII anonymization with an automated safety gate that **drops the schema if any real data remains**: zero exposure risk, by construction. As an independent consultant, I deployed and operated **containerized services on VPS** (Docker, Postgres, Redis) at **24/7 uptime** with SLA instrumentation, with hands-on Linux administration and real incident response. I also lead **Ares**, a UFC extension project in **Cybersecurity/DevSecOps** (~14-member team, in-person CTF, security labs).
+At **Youlex** (legaltech), I work as **Infrastructure Engineer**: I worked on the **AWS production infrastructure** (EC2/ECR, GitHub Actions CI/CD, Docker, Cloudflare edge) and designed a **secure staging environment** with idempotent PII anonymization and an automated safety gate that **drops the schema if any real data remains** (zero exposure risk, by construction). As an independent consultant, I deployed and operated **containerized services on VPS** (Docker, Postgres, Redis) at **24/7 uptime** with SLA instrumentation, with hands-on Linux administration and real incident response. I also lead **Ares**, a UFC research and extension project focused on **cybersecurity**.
 
-Currently studying for **CKA (Kubernetes)** and **AWS Certified Cloud Practitioner**, with public public hands-on labs in my repos: a **kubeadm cluster** (RBAC, NetworkPolicies, PodSecurity) and **Terraform on AWS**.
+Currently studying for certifications like the **CKA (Kubernetes)** and **AWS Foundations**, with hands-on labs in my repos: a **kubeadm cluster** (RBAC, NetworkPolicies, PodSecurity) and **Terraform on AWS**.
 
 > Background in **AI/MLOps & LLM Security** (RAG systems, quality gates, guardrails): I know the workloads that run on top of the infrastructure I secure.
 
@@ -63,7 +63,7 @@ Currently studying for **CKA (Kubernetes)** and **AWS Certified Cloud Practition
 <div>
   <img src="https://img.shields.io/badge/Kubernetes%20(CKA)-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
   <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS%20Cloud%20Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS%20Foundations-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
 </div>
 
 ### Databases
