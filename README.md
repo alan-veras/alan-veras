@@ -101,9 +101,6 @@ Currently studying for certifications like the **CKA (Kubernetes)** and **AWS Fo
   <a href="https://www.linkedin.com/in/alan-veras-b4b63137a/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://alanveras.me" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" />
-  </a>
 </div>
 
 ---
