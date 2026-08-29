@@ -1,6 +1,6 @@
 <!-- =========================================================
      ALAN VERAS • GITHUB PROFILE README
-     Gray/Blue Theme | HTML Safe Version (EN)
+     Preto e branco | HTML Safe Version (EN)
 ========================================================= -->
 
 <!-- TOP BANNER (SVG ANIMADO, VERSIONADO NO REPO) -->
@@ -10,14 +10,6 @@
     alt="Alan Veras — Infrastructure &amp; Cloud Engineer | AI &amp; MLOps"
     width="100%"
   />
-</p>
-
-<!-- TYPING PHRASE (SVG ANIMADO)
-     Par claro/escuro: o fragmento #gh-*-mode-only e o metodo oficial do GitHub.
-     Antes a cor era FFFFFF fixo, invisivel para quem usa o tema claro. -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=18&duration=2600&pause=800&center=true&vCenter=true&width=900&lines=Building+the+infrastructure+that+keeps+systems+in+production%2C+with+AI+on+top.&color=58A6FF#gh-dark-mode-only" alt="Building the infrastructure that keeps systems in production, with AI on top." />
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=18&duration=2600&pause=800&center=true&vCenter=true&width=900&lines=Building+the+infrastructure+that+keeps+systems+in+production%2C+with+AI+on+top.&color=0969DA#gh-light-mode-only" alt="Building the infrastructure that keeps systems in production, with AI on top." />
 </p>
 
 ---
