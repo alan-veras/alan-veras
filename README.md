@@ -3,20 +3,21 @@
      Gray/Blue Theme | HTML Safe Version (EN)
 ========================================================= -->
 
-<!-- TOP BANNER (GRAY/BLUE GRADIENT) -->
+<!-- TOP BANNER (SVG ANIMADO, VERSIONADO NO REPO) -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=230&text=Alan%20Veras&fontColor=FFFFFF&fontAlign=50&fontAlignY=35&fontSize=56&desc=%20Infrastructure%20%26%20Cloud%20Engineer%20%7C%20AI%20%26%20MLOps&descAlign=50&descAlignY=62&animation=twinkling&color=0:0D1117,50:2C2F36,100:00D9FF"
-    alt="Alan Veras banner"
+    src="assets/banner.svg"
+    alt="Alan Veras — Infrastructure &amp; Cloud Engineer | AI &amp; MLOps"
+    width="100%"
   />
 </p>
 
-<!-- TYPING PHRASE (ANIMATED SVG) -->
+<!-- TYPING PHRASE (SVG ANIMADO)
+     Par claro/escuro: o fragmento #gh-*-mode-only e o metodo oficial do GitHub.
+     Antes a cor era FFFFFF fixo, invisivel para quem usa o tema claro. -->
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=18&duration=2600&pause=800&color=FFFFFF&center=true&vCenter=true&width=900&lines=Building+the+infrastructure+that+keeps+systems+in+production%2C+with+AI+on+top."
-    alt="Typing text"
-  />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=18&duration=2600&pause=800&center=true&vCenter=true&width=900&lines=Building+the+infrastructure+that+keeps+systems+in+production%2C+with+AI+on+top.&color=58A6FF#gh-dark-mode-only" alt="Building the infrastructure that keeps systems in production, with AI on top." />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=18&duration=2600&pause=800&center=true&vCenter=true&width=900&lines=Building+the+infrastructure+that+keeps+systems+in+production%2C+with+AI+on+top.&color=0969DA#gh-light-mode-only" alt="Building the infrastructure that keeps systems in production, with AI on top." />
 </p>
 
 ---
