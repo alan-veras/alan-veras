@@ -77,14 +77,6 @@ I also lead **Ares**, an extension project at UFC, with a team of ~14 people acr
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alan-veras&theme=tokyo-night&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFD700&area=true&hide_border=true"/>
-</div>
-
----
-
 ## Languages and Tools
 <img src="https://skillicons.dev/icons?i=python,typescript,fastapi,nodejs,postgresql,docker,aws,git&perline=10" />
 
