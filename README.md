@@ -16,7 +16,7 @@
 
 ## About Me
 
-I'm an **Infrastructure & Cloud Engineer** with a foundation in **AI & MLOps**. I got here the most practical way possible: I had to put AI systems into production and found that the hard problem is almost never the model, it is the infrastructure holding it up.
+I'm an **AI Developer** with a foundation in **Infraestructure**. I got here the most practical way possible: I had to put AI systems into production and found that the hard problem is almost never the model, it is the infrastructure holding it up.
 
 At **Youlex** (legaltech), I work on the **production infrastructure**: AWS EC2/ECR with GitHub Actions CI/CD, Docker, Cloudflare edge deployment, an async ARQ/Redis queue, SSE streaming, and uptime and latency monitoring. I also maintain the **8-stage data pipeline** processing **7.2 GB** of TCU open data with **automated per-stage quality gates**, the discipline that sustained the product's hybrid-RAG search engine at **Recall@5 of 94%**.
 
